@@ -26,8 +26,8 @@
 	"dependencies": {
 		"@trenskow/caseit": "^1.4.36",
 		"@trenskow/parallel": "^0.1.154",
-		"@trenskow/print": "^0.1.91",
-		"isvalid": "^5.0.34"
+		"@trenskow/print": "^0.1.92",
+		"isvalid": "^5.0.35"
 	},
 	"devDependencies": {
 		"@eslint/eslintrc": "^3.3.7",

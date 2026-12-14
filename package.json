@@ -24,10 +24,10 @@
 	},
 	"homepage": "https://github.com/trenskow/arguments-parser#readme",
 	"dependencies": {
-		"@trenskow/caseit": "^1.4.35",
-		"@trenskow/parallel": "^0.1.153",
-		"@trenskow/print": "^0.1.90",
-		"isvalid": "^5.0.33"
+		"@trenskow/caseit": "^1.4.36",
+		"@trenskow/parallel": "^0.1.154",
+		"@trenskow/print": "^0.1.91",
+		"isvalid": "^5.0.34"
 	},
 	"devDependencies": {
 		"@eslint/eslintrc": "^3.3.7",

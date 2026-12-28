@@ -26,7 +26,7 @@
 	"dependencies": {
 		"@trenskow/caseit": "^1.4.37",
 		"@trenskow/parallel": "^0.1.157",
-		"@trenskow/print": "^0.1.94",
+		"@trenskow/print": "^0.1.95",
 		"isvalid": "^5.0.37"
 	},
 	"devDependencies": {
